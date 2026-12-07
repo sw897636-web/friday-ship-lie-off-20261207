@@ -4,7 +4,7 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 // the most convincing lie a developer tells themselves right before
 // shipping on a Friday.
 const LINE =
-  "It's fine to ship Friday — the bugs clocked out at five like everyone else.";
+  "It's fine to ship Friday — bugs need two business days to file a complaint.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 if (LINE.length > 140) {
