@@ -8,6 +8,6 @@ make.fun entry for [The Friday Ship Lie-Off](https://make.fun/bounty/u-quick-wre
 
 ## Entry
 
-> It's fine to ship Friday — the bugs clocked out at five like everyone else.
+> It's fine to ship Friday — whatever breaks has to clear a two-day waiting period before it's officially my fault.
 
 The program `main.ts` writes this line to `/output/entry.txt`.
